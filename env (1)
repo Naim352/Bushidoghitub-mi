@@ -1,0 +1,28 @@
+# ══════════════════════════════════════════════
+# BUSHIDO STORE — Variables d'environnement
+# Place ce fichier à la racine du projet
+# NE PAS METTRE SUR GITHUB (.gitignore)
+# ══════════════════════════════════════════════
+
+# 🔴 OBLIGATOIRE
+# Copie depuis Railway → service PostgreSQL → onglet Variables → DATABASE_URL
+DATABASE_URL=COLLE_ICI_TA_DATABASE_URL_RAILWAY
+
+# 🔴 OBLIGATOIRE — Clé secrète tokens JWT (mets ce que tu veux)
+JWT_SECRET=bushido_secret_2024
+
+# 🔴 OBLIGATOIRE — URL de ton site Railway
+# Ex: https://bushido-store.up.railway.app
+FRONTEND_URL=COLLE_ICI_URL_DE_TON_SITE_RAILWAY
+
+# 🟡 Stripe — depuis dashboard.stripe.com
+STRIPE_SECRET_KEY=sk_test_XXXXX
+STRIPE_WEBHOOK_SECRET=whsec_XXXXX
+
+# 🟡 Admin
+ADMIN_PASSWORD=monmotdepasse
+ADMIN_EMAIL=tonemail@gmail.com
+
+# 🟡 Gmail (pour emails automatiques)
+GMAIL_USER=tonemail@gmail.com
+GMAIL_APP_PASSWORD=xxxx xxxx xxxx xxxx
